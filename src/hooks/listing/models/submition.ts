@@ -1,0 +1,29 @@
+export interface IListingSubmition {
+  id: number;
+  memberId: string;
+  packId: string;
+  name: string;
+  email: string;
+  telegramId: string;
+  assetName: string;
+  assetTicker: string;
+  tokenType: string;
+  tokenId: string;
+  website: string;
+  explorerAddress: string;
+  logoUrl: string;
+  coinGekkoUrl: string;
+  coinMarketcapUrl: string;
+  twitterUrl: string;
+  telegramGroup: string;
+  discordChannel: string;
+  bitcointalkPost: string;
+  githubUrl: string;
+  apiEndpoint: string;
+  otherListed: string;
+  selectedMarket: string[];
+  assetDescription: string;
+  status: string;
+  createdAt: Date;
+  updatedAt: Date;
+}

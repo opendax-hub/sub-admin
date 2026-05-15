@@ -1,0 +1,2 @@
+export const GET_WALLETS = 'GET_WALLETS';
+export const GET_WALLETS_DETAILS = 'GET_WALLETS_DETAILS';

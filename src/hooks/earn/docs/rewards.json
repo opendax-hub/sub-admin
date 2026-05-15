@@ -1,0 +1,190 @@
+{
+  "data": [
+    {
+      "_id": "684e729db5574ebaa55e1029",
+      "memberId": "8652",
+      "uid": "IDF1A0048C1F",
+      "balance": {
+        "$numberDecimal": "0.002406000000000000"
+      },
+      "productId": 3,
+      "annualRate": 0.06,
+      "currencyId": "usdt",
+      "amount": "144.3600000000",
+      "usdAmount": {
+        "$numberDecimal": "0.0000014436"
+      },
+      "type": "earn",
+      "createdAt": "2025-06-15T07:13:33.878Z",
+      "__v": 0
+    },
+    {
+      "_id": "684e729db5574ebaa55e1028",
+      "memberId": "8650",
+      "uid": "IDD67305B74B",
+      "balance": {
+        "$numberDecimal": "0.022643544000000000"
+      },
+      "productId": 3,
+      "annualRate": 0.06,
+      "currencyId": "usdt",
+      "amount": "1358.6126400000000",
+      "usdAmount": {
+        "$numberDecimal": "0.000013586126400000001"
+      },
+      "type": "earn",
+      "createdAt": "2025-06-15T07:13:33.873Z",
+      "__v": 0
+    },
+    {
+      "_id": "684e729db5574ebaa55e1027",
+      "memberId": "8648",
+      "uid": "IDA593DC5084",
+      "balance": {
+        "$numberDecimal": "3.21440000000E-7"
+      },
+      "productId": 3,
+      "annualRate": 0.06,
+      "currencyId": "usdt",
+      "amount": "0.019286400000000",
+      "usdAmount": {
+        "$numberDecimal": "1.9286400000000003E-10"
+      },
+      "type": "earn",
+      "createdAt": "2025-06-15T07:13:33.868Z",
+      "__v": 0
+    },
+    {
+      "_id": "684e729db5574ebaa55e1026",
+      "memberId": "8647",
+      "uid": "ID07DA22FE5A",
+      "balance": {
+        "$numberDecimal": "0.000083579510000000"
+      },
+      "productId": 3,
+      "annualRate": 0.06,
+      "currencyId": "usdt",
+      "amount": "5.014770600000000",
+      "usdAmount": {
+        "$numberDecimal": "5.0147706000000006E-8"
+      },
+      "type": "earn",
+      "createdAt": "2025-06-15T07:13:33.865Z",
+      "__v": 0
+    },
+    {
+      "_id": "684e729db5574ebaa55e1025",
+      "memberId": "8644",
+      "uid": "ID2EC687548E",
+      "balance": {
+        "$numberDecimal": "0.002450000000000000"
+      },
+      "productId": 3,
+      "annualRate": 0.06,
+      "currencyId": "usdt",
+      "amount": "147.00000000",
+      "usdAmount": {
+        "$numberDecimal": "0.0000014700000000000001"
+      },
+      "type": "earn",
+      "createdAt": "2025-06-15T07:13:33.865Z",
+      "__v": 0
+    },
+    {
+      "_id": "684e729db5574ebaa55e1024",
+      "memberId": "8642",
+      "uid": "ID9050D1DBF5",
+      "balance": {
+        "$numberDecimal": "0.574760171574000000"
+      },
+      "productId": 3,
+      "annualRate": 0.06,
+      "currencyId": "usdt",
+      "amount": "34485.6102944400000000",
+      "usdAmount": {
+        "$numberDecimal": "0.00034485610294439996"
+      },
+      "type": "earn",
+      "createdAt": "2025-06-15T07:13:33.864Z",
+      "__v": 0
+    },
+    {
+      "_id": "684e729db5574ebaa55e1023",
+      "memberId": "8641",
+      "uid": "IDE6589BC9D6",
+      "balance": {
+        "$numberDecimal": "0.033668513000000000"
+      },
+      "productId": 3,
+      "annualRate": 0.06,
+      "currencyId": "usdt",
+      "amount": "2020.110779999999700000000",
+      "usdAmount": {
+        "$numberDecimal": "0.000020201107799999994"
+      },
+      "type": "earn",
+      "createdAt": "2025-06-15T07:13:33.861Z",
+      "__v": 0
+    },
+    {
+      "_id": "684e729db5574ebaa55e1022",
+      "memberId": "8638",
+      "uid": "ID14256AA6CD",
+      "balance": {
+        "$numberDecimal": "0.005050000000000000"
+      },
+      "productId": 3,
+      "annualRate": 0.06,
+      "currencyId": "usdt",
+      "amount": "303.00000000",
+      "usdAmount": {
+        "$numberDecimal": "0.0000030300000000000002"
+      },
+      "type": "earn",
+      "createdAt": "2025-06-15T07:13:33.856Z",
+      "__v": 0
+    },
+    {
+      "_id": "684e729db5574ebaa55e1021",
+      "memberId": "8635",
+      "uid": "IDB42D46A5A0",
+      "balance": {
+        "$numberDecimal": "7.9343660000E-8"
+      },
+      "productId": 3,
+      "annualRate": 0.06,
+      "currencyId": "usdt",
+      "amount": "0.004760619600000000",
+      "usdAmount": {
+        "$numberDecimal": "4.7606196000000005E-11"
+      },
+      "type": "earn",
+      "createdAt": "2025-06-15T07:13:33.855Z",
+      "__v": 0
+    },
+    {
+      "_id": "684e729db5574ebaa55e1020",
+      "memberId": "8634",
+      "uid": "ID0B4FD550E9",
+      "balance": {
+        "$numberDecimal": "0.000003977633000000"
+      },
+      "productId": 3,
+      "annualRate": 0.06,
+      "currencyId": "usdt",
+      "amount": "0.2386579800000000",
+      "usdAmount": {
+        "$numberDecimal": "2.3865797999999998E-9"
+      },
+      "type": "earn",
+      "createdAt": "2025-06-15T07:13:33.852Z",
+      "__v": 0
+    }
+  ],
+  "meta": {
+    "total": 7308062,
+    "page": 1,
+    "limit": 10,
+    "totalPages": 730807
+  }
+}

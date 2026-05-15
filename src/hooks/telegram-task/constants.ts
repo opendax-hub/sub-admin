@@ -1,0 +1,2 @@
+export const LIST_WINNER="LIST_WINNER";
+export const SEND_REWARD="SEND_REWARD";

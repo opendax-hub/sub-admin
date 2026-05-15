@@ -1,0 +1,7 @@
+export const COIN_LIST = "COIN_LIST"
+export const COIN_DETAIL = "COIN_DETAIL"
+export const CREATE_COIN_DETAIL = "CREATE_COIN_DETAIL"
+export const EDIT_COIN_DETAIL = "EDIT_COIN_DETAIL"
+export const DELETE_COIN_DETAIL = "DELETE_COIN_DETAIL"
+export const COIN_ID_LIST = "COIN_ID_LIST"
+export const PAGE_SIZE = 50;

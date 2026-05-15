@@ -1,0 +1,80 @@
+.popup-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 1050;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(2px);
+}
+
+.popup-overlay {
+    position: absolute;
+    inset: 0;
+    cursor: pointer;
+}
+
+.popup-container {
+    position: relative;
+    z-index: 1060;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 1rem;
+    border-radius: 1rem;
+    animation: fadeIn 0.3s ease;
+    background: rgb(44, 45, 58); /* Dark card */
+    color: #f1f1f1; /* Light text on dark background */
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Card header text (title) */
+.popup-container h5,
+.popup-container h2,
+.popup-container .card-title {
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+
+/* Paragraphs, message text */
+.popup-container p,
+.popup-container .card-text {
+    color: #d1d1d1;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/* Checkbox label */
+.popup-container label {
+    color: #ccc;
+    font-size: 0.95rem;
+    user-select: none;
+}
+
+/* Close button */
+.custom-close-button {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    z-index: 10;
+    background: transparent;
+    border: none;
+    color: #aaa;
+    cursor: pointer;
+    transition: color 0.2s ease-in-out;
+}
+
+.custom-close-button:hover {
+    color: #fff;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

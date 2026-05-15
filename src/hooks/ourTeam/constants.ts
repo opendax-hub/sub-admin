@@ -1,0 +1,7 @@
+export const FETCH_SOCIAL = 'FETCH_SOCIAL';
+export const CREATE_SOCIAL = 'CREATE_SOCIAL';
+export const CREATE_MEMBER = 'CREATE_MEMBER';
+export const FETCH_MEMBER = 'FETCH_MEMBER';
+export const DELETE_MEMBER = 'DELETE_MEMBER';
+export const MEMBER_DETAIL = 'MEMBER_DETAIL';
+export const UPDATE_MEMBER = 'UPDATE_MEMBER';

@@ -1,0 +1,1 @@
+export const MARKET_LIST = 'MARKET_LIST';

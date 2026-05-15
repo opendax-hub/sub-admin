@@ -1,0 +1,1 @@
+export const LOCAL_HIDDEN_CURRENCIES = 'hiddenCurrencies';

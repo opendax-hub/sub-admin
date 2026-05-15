@@ -1,0 +1,109 @@
+#!groovy
+
+pipeline {
+    agent any
+
+    environment {
+        SERVER_NAME = 'DEV-server'
+        SERVER_IP = credentials('server-ip')
+        SERVER_USERNAME = credentials('server-username')
+        SERVER_PASSWORD = credentials('server-password')
+        GIT_USERNAME = credentials('github-username')
+        GIT_TOKEN = credentials('github-token')
+        GITHUB_REPO_URL = 'github.com/utitrade-tech/dashboard-ui.git'
+        REPO_NAME = 'dashboard-ui-jenkins-autobuild'
+        APP_PATH = '/home/app'
+        UI_PATH = "${APP_PATH}/${REPO_NAME}"
+        OPENDAX_PATH = "${APP_PATH}/opendax-new"
+        COMMIT_HASH = sh(script: 'git rev-parse --short HEAD', returnStdout: true).trim()
+    }
+
+    options {
+        timeout(time: 1, unit: 'HOURS')
+    }
+
+    stages {
+        stage('Pull latest code') {
+            steps {
+                script {
+                    sshCommand remote: [
+                        name: "${env.SERVER_NAME}",
+                        host: "${env.SERVER_IP}",
+                        user: "${env.SERVER_USERNAME}",
+                        password: "${env.SERVER_PASSWORD}",
+                        allowAnyHosts: true
+                    ], command: """
+                        if [ -d "${env.APP_PATH}/${env.REPO_NAME}" ]; then
+                            echo "Directory exists, pulling the latest changes..."
+                            cd "${env.APP_PATH}/${env.REPO_NAME}" &&
+                            git pull origin development
+                        else
+                            echo "Directory does not exist, cloning the repository..."
+                            cd "${env.APP_PATH}" &&
+                            git clone "https://${env.GIT_USERNAME}:${env.GIT_TOKEN}@${env.GITHUB_REPO_URL}" "${env.REPO_NAME}" &&
+                            cd "${env.APP_PATH}/${env.REPO_NAME}" &&
+                            git checkout development && git pull origin development
+                        fi
+                    """
+                }
+            }
+        }
+
+        stage('Build docker image') {
+            steps {
+                script {
+                    sshCommand remote: [
+                        name: "${env.SERVER_NAME}",
+                        host: "${env.SERVER_IP}",
+                        user: "${env.SERVER_USERNAME}",
+                        password: "${env.SERVER_PASSWORD}",
+                        allowAnyHosts: true
+                    ], command: """
+                        cd "${env.UI_PATH}" &&
+                        docker build -t automation/admin-ui-test:${env.COMMIT_HASH} .
+                    """
+                }
+            }
+        }
+
+        stage('Replace dashboard tag in opendax') {
+            steps {
+                script {
+                    sshCommand remote: [
+                        name: "${env.SERVER_NAME}",
+                        host: "${env.SERVER_IP}",
+                        user: "${env.SERVER_USERNAME}",
+                        password: "${env.SERVER_PASSWORD}",
+                        allowAnyHosts: true
+                    ], command: """
+                        cd "${env.OPENDAX_PATH}" &&
+                        sed -i "s|dashboard:.*|dashboard: automation/admin-ui-test:${env.COMMIT_HASH}|g" ${env.OPENDAX_PATH}/config/app.yml
+                        echo "Dashboard tag replaced successfully!"
+                    """
+                }
+            }
+        }
+
+        stage('Restart opendax') {
+            steps {
+                script {
+                    sshCommand remote: [
+                        name: "${env.SERVER_NAME}",
+                        host: "${env.SERVER_IP}",
+                        user: "${env.SERVER_USERNAME}",
+                        password: "${env.SERVER_PASSWORD}",
+                        allowAnyHosts: true
+                    ], command: """
+                        if [ "\$(whoami)" == "app" ]; then
+                            cd "${env.OPENDAX_PATH}" &&
+                            rake render:config && rake service:dashboard
+                          else
+                            cd "${env.OPENDAX_PATH}" &&
+                            su app -c 'rake render:config && rake service:dashboard'
+                        fi
+                    """
+                }
+            }
+        }
+    }
+}

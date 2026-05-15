@@ -1,0 +1,115 @@
+{
+  "name": "mosaic-light-react",
+  "license": "MIT",
+  "version": "0.1.0",
+  "private": true,
+  "homepage": "bit-admin",
+  "dependencies": {
+    "@tailwindcss/forms": "^0.5.10",
+    "@testing-library/jest-dom": "^5.11.10",
+    "@testing-library/react": "^11.2.6",
+    "@testing-library/user-event": "^12.8.3",
+    "@types/file-saver": "^2.0.5",
+    "@types/jest": "^27.0.2",
+    "@types/lodash": "^4.17.20",
+    "@types/node": "^16.11.6",
+    "@types/react-copy-to-clipboard": "^5.0.4",
+    "@types/react-csv": "^1.1.2",
+    "@types/styled-components": "^5.1.20",
+    "@vitejs/plugin-react": "^4.0.0",
+    "antd": "^4.20.0",
+    "autoprefixer": "^10.4.0",
+    "axios": "0.21.1",
+    "bignumber.js": "^9.1.2",
+    "chart.js": "^3.0.2",
+    "chartjs-adapter-moment": "^1.0.0",
+    "chroma-js": "^3.1.2",
+    "clsx": "^1.1.1",
+    "cruip-js-toolkit": "^1.0.3",
+    "cryptocurrency-icons": "^0.18.0",
+    "date-fns": "^2.28.0",
+    "draft-js": "^0.10.1",
+    "draft-js-export-html": "^1.4.1",
+    "draft-js-import-html": "^1.4.1",
+    "draftjs-to-html": "^0.9.1",
+    "file-saver": "^2.0.5",
+    "html-to-draftjs": "^1.5.0",
+    "json-edit-react": "^1.21.1",
+    "lodash": "^4.17.21",
+    "moment": "^2.29.1",
+    "postcss": "^8.2.9",
+    "prettier": "^2.7.1",
+    "react": "^17.0.2",
+    "react-chartjs-2": "^5.2.0",
+    "react-copy-to-clipboard": "^5.1.0",
+    "react-datepicker": "4.11.0",
+    "react-dom": "^17.0.2",
+    "react-draft-wysiwyg": "^1.14.7",
+    "react-flatpickr": "^3.10.7",
+    "react-icons": "^4.3.1",
+    "react-query": "^3.34.7",
+    "react-redux": "^7.2.6",
+    "react-router": "6",
+    "react-router-dom": "^6.2.1",
+    "react-select": "^5.10.1",
+    "react-switch": "^6.0.0",
+    "react-table": "^7.8.0",
+    "react-transition-group": "^4.4.2",
+    "recoil": "^0.5.2",
+    "sass": "^1.58.0",
+    "string-similarity": "^4.0.4",
+    "styled-components": "^5.3.3",
+    "tailwindcss": "^3.3.0",
+    "typescript": "^4.4.4",
+    "vite": "^4.0.0",
+    "web-vitals": "^1.1.1",
+    "xlsx": "^0.18.2"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src",
+    "prettier:fix": "prettier --write",
+    "prettier:check": "prettier --check ."
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "lint-staged": {
+    "src/**/*.{js,jsx,ts,tsx,json,css,scss,md}": [
+      "yarn prettier:fix"
+    ]
+  },
+  "devDependencies": {
+    "@babel/plugin-proposal-private-property-in-object": "^7.21.11",
+    "@types/chroma-js": "^3.1.1",
+    "@types/draft-js": "^0.11.8",
+    "@types/draftjs-to-html": "^0.8.1",
+    "@types/moment": "^2.13.0",
+    "@types/react": "17",
+    "@types/react-datepicker": "^7.0.0",
+    "@types/react-dom": "17",
+    "@types/react-draft-wysiwyg": "^1.13.4",
+    "@types/react-transition-group": "^4.4.4",
+    "@types/string-similarity": "^4.0.2",
+    "husky": "^8.0.1",
+    "less": "^4.4.0",
+    "less-loader": "^12.3.0",
+    "lint-staged": "^13.0.3"
+  }
+}
